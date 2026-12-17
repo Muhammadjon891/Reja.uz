@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reja.uz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ46JvJeWUllFUFvo8ob--i66aHM3vod11FAgipsRdMjA&s">
+</head>
+<body>
+
+<div class="asosiy-oyna">
+  <div class="mobil-parda" id="mobilParda"></div>
+
+  <aside class="yon-panel" id="yonPanel">
+    <div class="yon-yuqori">
+      <div class="brend-qatori">
+        <a href="#" class="brend-nomi" id="brendHavola">
+          <span class="brend-belgi"><i class="fa-solid fa-check"></i></span>
+          <span>Reja.uz</span>
+        </a>
+        <button class="panel-yopish" id="panelYopish" aria-label="Yopish">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="menyu-royxati">
+        <button class="menyu-bandi faol" data-bolim="doskalar">
+          <i class="fa-solid fa-table-list"></i>
+          <span>Doskalar</span>
+        </button>
+        <button class="menyu-bandi" data-bolim="shablonlar">
+          <i class="fa-regular fa-folder-open"></i>
+          <span>Shablonlar</span>
+        </button>
+        <button class="menyu-bandi" data-bolim="sozlamalar">
+          <i class="fa-solid fa-gear"></i>
+          <span>Sozlamalar</span>
+        </button>
+        <button class="menyu-bandi" data-bolim="profil">
+          <i class="fa-regular fa-user"></i>
+          <span>Profil</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="foydalanuvchi-profili" id="profilHavola">
+      <span class="profil-harf" id="yonProfilHarf">M</span>
+      <span class="profil-ism" id="yonProfilIsm">Muhammadjon</span>
+    </div>
+  </aside>
+
+  <main class="ish-maydoni">
+    <header class="bosh-qism">
+      <div class="bosh-chap">
+        <button class="mobil-tugma" id="mobilMenyuOchish" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <h1 class="bosh-sarlavha" id="sahifaSarlavhasi" title="Tahrirlash uchun bosing">Loyiha doskasi</h1>
+      </div>
+
+      <div class="bosh-amallar" id="doskaAmallari">
+        <button class="oddiy-tugma" id="saqlashTugmasi">
+          <i class="fa-regular fa-floppy-disk"></i>
+          <span>Saqlash</span>
+        </button>
+        <button class="oddiy-tugma" id="ustunQoshishTugmasi">
+          <i class="fa-solid fa-plus"></i>
+          <span>Yangi ustun</span>
+        </button>
+        <button class="qoshish-tugmasi" id="vazifaQoshishTugmasi">
+          <i class="fa-solid fa-plus"></i>
+          <span>Yangi vazifa</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="asosiy-kontent" id="asosiyKontent"></div>
+  </main>
+</div>
+
+<div class="oyna-parda" id="vazifaOynasi">
+  <div class="tahrirlash-oynasi">
+    <div class="oyna-sarlavha-qatori">
+      <h2 class="oyna-sarlavha" id="vazifaOynaSarlavha">Yangi vazifa</h2>
+      <button class="belgi-tugma" data-yopish="vazifaOynasi"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <form class="oyna-forma" id="vazifaFormasi">
+      <input type="hidden" id="vazifaId">
+      <div class="forma-guruh">
+        <label class="forma-yorliq" for="vazifaNomi">Sarlavha</label>
+        <input type="text" class="forma-kiritish" id="vazifaNomi" placeholder="Vazifa nomi" required>
+      </div>
+      <div class="forma-guruh">
+        <label class="forma-yorliq" for="vazifaIzoh">Tavsif</label>
+        <textarea class="forma-kiritish" id="vazifaIzoh" placeholder="Qisqacha ma'lumot..."></textarea>
+      </div>
+      <div class="forma-ikki">
+        <div class="forma-guruh">
+          <label class="forma-yorliq" for="vazifaUstun">Ustun</label>
+          <select class="forma-kiritish" id="vazifaUstun"></select>
+        </div>
+        <div class="forma-guruh">
+          <label class="forma-yorliq" for="vazifaUstuvorlik">Ustuvorlik</label>
+          <select class="forma-kiritish" id="vazifaUstuvorlik">
+            <option value="Past">Past</option>
+            <option value="O'rta">O'rta</option>
+            <option value="Yuqori">Yuqori</option>
+          </select>
+        </div>
+      </div>
+      <div class="forma-ikki">
+        <div class="forma-guruh">
+          <label class="forma-yorliq" for="vazifaKategoriya">Kategoriya</label>
+          <input type="text" class="forma-kiritish" id="vazifaKategoriya" placeholder="Masalan: Dizayn">
+        </div>
+        <div class="forma-guruh">
+          <label class="forma-yorliq" for="vazifaMuddat">Muddat</label>
+          <input type="date" class="forma-kiritish" id="vazifaMuddat">
+        </div>
+      </div>
+      <div class="oyna-pastki">
+        <button type="button" class="oddiy-tugma" data-yopish="vazifaOynasi">Bekor qilish</button>
+        <button type="submit" class="qoshish-tugmasi">Saqlash</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="oyna-parda" id="ustunOynasi">
+  <div class="tahrirlash-oynasi oyna-kichik">
+    <div class="oyna-sarlavha-qatori">
+      <h2 class="oyna-sarlavha">Yangi ustun</h2>
+      <button class="belgi-tugma" data-yopish="ustunOynasi"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <form class="oyna-forma" id="ustunFormasi">
+      <div class="forma-guruh">
+        <label class="forma-yorliq" for="yangiUstunNomi">Ustun nomi</label>
+        <input type="text" class="forma-kiritish" id="yangiUstunNomi" placeholder="Masalan: Kutilmoqda" required>
+      </div>
+      <div class="oyna-pastki">
+        <button type="button" class="oddiy-tugma" data-yopish="ustunOynasi">Bekor qilish</button>
+        <button type="submit" class="qoshish-tugmasi">Qo'shish</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="oyna-parda" id="tasdiqOynasi">
+  <div class="tahrirlash-oynasi oyna-kichik">
+    <div class="oyna-sarlavha-qatori">
+      <h2 class="oyna-sarlavha" id="tasdiqSarlavha">Tasdiqlash</h2>
+      <button class="belgi-tugma" data-yopish="tasdiqOynasi"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <p class="tasdiq-matn" id="tasdiqMatn"></p>
+    <div class="oyna-pastki">
+      <button type="button" class="oddiy-tugma" data-yopish="tasdiqOynasi">Bekor qilish</button>
+      <button type="button" class="xavf-tugmasi" id="tasdiqTugmasi">O'chirish</button>
+    </div>
+  </div>
+</div>
+
+<div class="xabarnoma-qutisi" id="xabarnomaQutisi"></div>
+ <script src="script.js"></script>
+</body>
+</html>
